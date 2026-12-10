@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "meteorite",
+  "version": "${version}",
+  "name": "Meteorite",
+  "description": "Метеорит: 3 суток оранжевой звездой в небе, сутки сближения, падение, огромный кратер. Запускается командой администратора.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.meteorite.MeteoriteMod"],
+    "client": ["dev.meteorite.client.MeteoriteClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
